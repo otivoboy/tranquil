@@ -1,0 +1,136 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-main-image",
+      "description": "Serene yoga practitioner in a sun-drenched studio",
+      "imageUrl": "/images/hero.jpg",
+      "imageHint": "yoga pose"
+    },
+    {
+      "id": "vinyasa-flow",
+      "description": "Vinyasa Flow yoga class in session",
+      "imageUrl": "/images/vinyasa-flow.jpg",
+      "imageHint": "yoga class"
+    },
+    {
+      "id": "hatha-basics",
+      "description": "Hatha Basics yoga class with instructor guiding students",
+      "imageUrl": "/images/hatha-basics.jpg",
+      "imageHint": "yoga beginner"
+    },
+    {
+      "id": "yin-restorative",
+      "description": "Yin Restorative yoga with participants in deep relaxation poses",
+      "imageUrl": "/images/yin-restorative.jpg",
+      "imageHint": "yoga relax"
+    },
+    {
+      "id": "power-yoga",
+      "description": "Power Yoga class with challenging poses and strength building",
+      "imageUrl": "/images/power-yoga.jpg",
+      "imageHint": "yoga power"
+    },
+    {
+      "id": "morning-flow",
+      "description": "Morning Flow yoga class with sunrise light",
+      "imageUrl": "/images/morning-flow.jpg",
+      "imageHint": "yoga morning"
+    },
+    {
+      "id": "meditation-breathwork",
+      "description": "Meditation class with peaceful atmosphere",
+      "imageUrl": "/images/meditation-breathwork.jpg",
+      "imageHint": "meditation peace"
+    },
+    {
+      "id": "instructor-jackie",
+      "description": "Jackie Wairimu - Yoga instructor and founder",
+      "imageUrl": "/images/instructor-jackie.jpg",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "instructor-veronica",
+      "description": "Veronica - Vinyasa and mobility instructor",
+      "imageUrl": "/images/instructor-veronica.jpg",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "instructor-stella",
+      "description": "Stella - Restorative and trauma-informed yoga specialist",
+      "imageUrl": "/images/instructor-stella.jpg",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "gallery-main-studio",
+      "description": "Main yoga studio with natural lighting and wooden floors",
+      "imageUrl": "/images/gallery-main-studio.jpg",
+      "imageHint": "yoga studio"
+    },
+    {
+      "id": "tranquil-studio-interior",
+      "description": "Tranquil studio interior with natural light and calming decor",
+      "imageUrl": "/images/tranquil-studio-interior.jpg",
+      "imageHint": "yoga studio"
+    },
+    {
+      "id": "gallery-workshop",
+      "description": "Yoga workshop with instructor demonstrating poses to students",
+      "imageUrl": "/images/gallery-workshop.jpg",
+      "imageHint": "yoga group"
+    },
+    {
+      "id": "gallery-retreat",
+      "description": "Outdoor yoga retreat in a natural setting with mountains",
+      "imageUrl": "/images/gallery-retreat.jpg",
+      "imageHint": "yoga mountain"
+    },
+    {
+      "id": "gallery-community",
+      "description": "Community yoga class with diverse group of participants",
+      "imageUrl": "/images/gallery-community.jpg",
+      "imageHint": "people group"
+    },
+    {
+      "id": "gallery-morning",
+      "description": "Early morning yoga class with sunrise light streaming through windows",
+      "imageUrl": "/images/gallery-morning.jpg",
+      "imageHint": "yoga sunrise"
+    },
+    {
+      "id": "gallery-meditation",
+      "description": "Meditation session with candles and peaceful ambiance",
+      "imageUrl": "/images/gallery-meditation.jpg",
+      "imageHint": "meditation candles"
+    },
+    {
+      "id": "gallery-power",
+      "description": "Power yoga class with students in challenging poses",
+      "imageUrl": "/images/gallery-power.jpg",
+      "imageHint": "yoga strength"
+    },
+    {
+      "id": "gallery-props",
+      "description": "Yoga props and equipment arranged neatly in studio",
+      "imageUrl": "/images/gallery-props.jpg",
+      "imageHint": "yoga equipment"
+    },
+    {
+      "id": "gallery-corner",
+      "description": "Peaceful corner of yoga studio with plants",
+      "imageUrl": "/images/gallery-corner.jpg",
+      "imageHint": "studio plants"
+    },
+    {
+      "id": "gallery-demonstration",
+      "description": "Yoga instructor demonstrating pose to attentive students",
+      "imageUrl": "/images/gallery-demonstration.jpg",
+      "imageHint": "yoga teacher"
+    },
+    {
+      "id": "gallery-guidance",
+      "description": "Instructor adjusting student's pose with care and attention",
+      "imageUrl": "/images/gallery-guidance.jpg",
+      "imageHint": "yoga adjust"
+    }
+  ]
+}
